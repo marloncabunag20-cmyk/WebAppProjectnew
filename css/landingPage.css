@@ -1,0 +1,149 @@
+.landing-page {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #E65100, #FF6600);
+    color: white;
+    display: flex;
+    flex-direction: column;
+}
+
+.landing-navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+}
+
+.landing-navbar .logo {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.landing-navbar .nav-links a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 16px;
+    padding: 8px 20px;
+    border-radius: 5px;
+    transition: background 0.3s;
+}
+
+.landing-navbar .nav-links a:hover {
+    background: rgba(255,255,255,0.15);
+}
+
+.landing-navbar .nav-links a.btn-login {
+    border: 2px solid white;
+}
+
+.landing-navbar .nav-links a.btn-register {
+    background: #28a745;
+    border: 2px solid #28a745;
+}
+
+.landing-navbar .nav-links a.btn-register:hover {
+    background: #1e7e34;
+    border-color: #1e7e34;
+}
+
+.landing-hero {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.hero-content h1 {
+    font-size: 52px;
+    margin-bottom: 15px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+.hero-content p {
+    font-size: 20px;
+    margin-bottom: 40px;
+    opacity: 0.95;
+    max-width: 600px;
+    line-height: 1.6;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.hero-buttons a {
+    padding: 14px 40px;
+    border-radius: 8px;
+    font-size: 18px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.hero-buttons a:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+.btn-primary {
+    background: #28a745;
+    color: white;
+}
+
+.btn-secondary {
+    background: white;
+    color: #FF6600;
+}
+
+.landing-features {
+    background: #f4f6f9;
+    color: #333;
+    padding: 60px 40px;
+    text-align: center;
+}
+
+.landing-features h2 {
+    font-size: 32px;
+    margin-bottom: 40px;
+    color: #FF6600;
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 30px;
+    justify-content: center;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.feature-card {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.feature-card h3 {
+    color: #FF6600;
+    margin-bottom: 10px;
+    font-size: 20px;
+}
+
+.feature-card p {
+    color: #666;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+.landing-footer {
+    background: #E65100;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 14px;
+}
